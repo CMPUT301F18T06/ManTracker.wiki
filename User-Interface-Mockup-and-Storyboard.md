@@ -1,4 +1,4 @@
-# GUI prototype
+# GUI Mockup
 
 # Storyboard
 
