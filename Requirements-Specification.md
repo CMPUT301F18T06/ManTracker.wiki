@@ -11,6 +11,18 @@
 **Actor(s):** 
 
 **Package:** Normal Operation
+
+| Step 	| User Action 	| System Response 	|
+|------	|-------------	|-----------------	|
+| 1    	|             	|                 	|
+| 2    	|             	|                 	|
+| 3    	|             	|                 	|
+| 4    	|             	|                 	|
+| 5    	|             	|                 	|
+| 6    	|             	|                 	|
+| 7    	|             	|                 	|
+| 8    	|             	|                 	|
+
 ***
 
 ### UC-1: Record skin issues
