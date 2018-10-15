@@ -1,6 +1,6 @@
 # Use Cases
 
-### UC-1: Record skin issues
+## UC-1: Record skin issues
 
 **Description:** On a phone, allow the user to take photos of skin issues and notes about medical issues.
 
@@ -25,9 +25,39 @@
 
 ***
 
-### UC-1: Record skin issues
+**Alternate Flow #2:**
 
-**Description:** On a phone, allow the user to take photos of skin issues and notes about medical issues.
+| Step 	| User Action 	| System Response 	|
+|------	|-------------	|-----------------	|
+| 1    	|             	|                 	|
+| 2    	|             	|                 	|
+| 3    	|             	|                 	|
+| 4    	|             	|                 	|
+| 5    	|             	|                 	|
+| 6    	|             	|                 	|
+| 7    	|             	|                 	|
+| 8    	|             	|                 	|
+
+***
+
+**Related Requirements:**
+
+| Req ID 	| Requirement Name 	|
+|--------	|------------------	|
+| 1      	|                  	|
+| 2      	|                  	|
+| 3      	|                  	|
+| 4      	|                  	|
+| 5      	|                  	|
+| 6      	|                  	|
+| 7      	|                  	|
+| 8      	|                  	|
+
+***
+
+## UC-2: ...
+
+**Description:** text
 
 **PreCondition:**
 
@@ -36,44 +66,48 @@
 **Actor(s):** 
 
 **Package:** Normal Operation
+
+| Step 	| User Action 	| System Response 	|
+|------	|-------------	|-----------------	|
+| 1    	|             	|                 	|
+| 2    	|             	|                 	|
+| 3    	|             	|                 	|
+| 4    	|             	|                 	|
+| 5    	|             	|                 	|
+| 6    	|             	|                 	|
+| 7    	|             	|                 	|
+| 8    	|             	|                 	|
+
 ***
 
-### UC-1: Record skin issues
+**Alternate Flow #2:**
 
-**Description:** On a phone, allow the user to take photos of skin issues and notes about medical issues.
+| Step 	| User Action 	| System Response 	|
+|------	|-------------	|-----------------	|
+| 1    	|             	|                 	|
+| 2    	|             	|                 	|
+| 3    	|             	|                 	|
+| 4    	|             	|                 	|
+| 5    	|             	|                 	|
+| 6    	|             	|                 	|
+| 7    	|             	|                 	|
+| 8    	|             	|                 	|
 
-**PreCondition:**
-
-**PostCondition:**
-
-**Actor(s):** 
-
-**Package:** Normal Operation
 ***
 
-### UC-1: Record skin issues
+**Related Requirements:**
 
-**Description:** On a phone, allow the user to take photos of skin issues and notes about medical issues.
+| Req ID 	| Requirement Name 	|
+|--------	|------------------	|
+| 1      	|                  	|
+| 2      	|                  	|
+| 3      	|                  	|
+| 4      	|                  	|
+| 5      	|                  	|
+| 6      	|                  	|
+| 7      	|                  	|
+| 8      	|                  	|
 
-**PreCondition:**
-
-**PostCondition:**
-
-**Actor(s):** 
-
-**Package:** Normal Operation
 ***
 
-### UC-1: Record skin issues
-
-**Description:** On a phone, allow the user to take photos of skin issues and notes about medical issues.
-
-**PreCondition:**
-
-**PostCondition:**
-
-**Actor(s):** 
-
-**Package:** Normal Operation
-***
 [I'm an inline-style link](https://www.google.com)
