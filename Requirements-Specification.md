@@ -1,3 +1,7 @@
+# Business Requirements
+
+# System Requirements
+
 # Use Cases
 
 ## UC-1: Record skin issues
