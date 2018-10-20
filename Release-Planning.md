@@ -27,4 +27,3 @@ UC-10: Search for Medical Record
 UC-11b  
 UC-12: Delete Medical Problem  
 UC-13: Delete Medical Problem Record  
-W.O.W. factor 
