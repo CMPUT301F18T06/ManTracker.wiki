@@ -47,9 +47,9 @@ Records have a timestamp and can have a geo-location, a body location, a title a
 [Discolored Skin Patches](https://www.healthline.com/health/discolored-skin-patches)
 
 ## Related/Competitive products
-http://www.mole-monitor.com/
-https://miiskin.com/
-https://www.skinvision.com/
+http://www.mole-monitor.com/  
+https://miiskin.com/  
+https://www.skinvision.com/  
 
 
 # License
