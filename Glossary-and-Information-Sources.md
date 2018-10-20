@@ -38,19 +38,19 @@ Medical problem records are recordings of a patient medical problem.
 Records have a timestamp and can have a geo-location, a body location, a title and comment, and/or a photo.
 
 
-# External references
-
-## Project References
-
-Travis CI Android example,  Nov 22, 2016  
-Matti, https://medium.com/@harmittaa  
-https://medium.com/@harmittaa/travis-ci-android-example-357f6e632fc4  
+# Information Sources
 
 ## Useful links
 
 [Moles, Freckles, and Skin Tags](https://www.webmd.com/skin-problems-and-treatments/guide/moles-freckles-skin-tags#1)
 
 [Discolored Skin Patches](https://www.healthline.com/health/discolored-skin-patches)
+
+## Related/Competitive products
+http://www.mole-monitor.com/
+https://miiskin.com/
+https://www.skinvision.com/
+
 
 # License
 
