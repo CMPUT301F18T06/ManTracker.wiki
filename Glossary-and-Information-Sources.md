@@ -14,19 +14,28 @@ A person using the ManTracker app with a Care Provider account.
 
 ## Account
 
+A profile with a unique userid and contact information(email address and a phone number)
 
+### Patient Account
+
+An account limited to doing the user stories related to patients.
+
+### Care Provider Account
+
+An account limited to doing the user stories related to care providers.
 
 ## Body Location
 
-
+A reference to a photo of a body with a named location and a point location on the photo.
 
 ## Medical Problem
 
-
+A potential issue for a patient, denoted with a title, date started, and a brief description.
 
 ## Medical Problem Record
 
-
+Medical problem records are recordings of a patient medical problem. 
+Records have a timestamp and can have a geo-location, a body location, a title and comment, and/or a photo.
 
 
 # External references
