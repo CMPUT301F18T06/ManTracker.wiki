@@ -1,18 +1,17 @@
-add_patient.png	Add storyboards	20 hours ago
+# Add patient
+(https://github.com/CMPUT301F18T06/ManTracker/tree/master/doc/Storyboards/add_patient.png)
 
+# Add photo
+(https://github.com/CMPUT301F18T06/ManTracker/tree/master/doc/Storyboards/add_photo.png)
 
+# Add record
+(https://github.com/CMPUT301F18T06/ManTracker/tree/master/doc/Storyboards/add_record.png)
 
-add_photo.png	Add storyboards	20 hours ago
+# Create Account
+(https://github.com/CMPUT301F18T06/ManTracker/tree/master/doc/Storyboards/create_acc.png)
 
+# View Slideshow
+(https://github.com/CMPUT301F18T06/ManTracker/tree/master/doc/Storyboards/view_slideshow.png)
 
-
-add_record.png	Add storyboards	20 hours ago
-
-
-
-create_acc.png	Add storyboards	20 hours ago
-
-
-view_slideshow.png
 
 
