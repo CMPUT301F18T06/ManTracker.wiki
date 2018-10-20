@@ -1,10 +1,9 @@
 User stories are mapped to use cases. So only use cases are shown.
 
-You must have some server connectivity working by project part 4.
-
 UC-7?
 
 # Initial Prototype Requirements (Part 4)
+Some server connectivity will be working.
 
 UC-1.1: Account Creation  
 UC-2: Record Medical Problem  
