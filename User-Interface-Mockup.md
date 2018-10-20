@@ -1,0 +1,11 @@
+# GUI Mockup
+![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/UIDesign/doc/UIDesign/UIDesign-01.png)  
+![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/UIDesign/doc/UIDesign/UIDesign-02.png)  
+![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/UIDesign/doc/UIDesign/UIDesign-03.png)  
+![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/UIDesign/doc/UIDesign/UIDesign-04.png)  
+![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/UIDesign/doc/UIDesign/UIDesign-05.png)  
+![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/UIDesign/doc/UIDesign/UIDesign-06.png)  
+![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/UIDesign/doc/UIDesign/UIDesign-07.png)  
+![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/UIDesign/doc/UIDesign/UIDesign-08.png)  
+![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/UIDesign/doc/UIDesign/UIDesign-09.png)  
+![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/UIDesign/doc/UIDesign/UIDesign-10.png)  

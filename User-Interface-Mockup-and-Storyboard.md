@@ -1,7 +1,0 @@
-# GUI Mockup
-
-# Storyboard
-
-TODO
-
-
