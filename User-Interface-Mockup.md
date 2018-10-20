@@ -1,4 +1,3 @@
-# GUI Mockup
 ![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/UIDesign/doc/UIDesign/UIDesign-01.png)  
 ![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/UIDesign/doc/UIDesign/UIDesign-02.png)  
 ![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/UIDesign/doc/UIDesign/UIDesign-03.png)  
