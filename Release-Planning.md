@@ -5,6 +5,7 @@ UC-7?
 # Initial Prototype Requirements (Part 4)
 Some server connectivity will be working.
 
+The following use cases will be completed:  
 UC-1.1: Account Creation  
 UC-2: Record Medical Problem  
 UC-3: Edit Medical Problem  
@@ -19,6 +20,7 @@ UC-11d
 
 # Release Requirements (Part 5)
 
+The following use cases will be completed:  
 UC-1: Log-in
 UC-8: View Slideshow of a Medical Problem  
 UC-10: Search for Medical Record  
