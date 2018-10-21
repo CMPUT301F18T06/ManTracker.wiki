@@ -1,8 +1,4 @@
-# Business Requirements
 
-# Software Requirements
-
-# Use Cases
 
 | Name                                                                                  | Account creation                                                                                                                                                                                                                                                                                                |
 | Goals                                                                                 | User can create a new account. Have option to be a Care Provider or a Patient.                                                                                                                                                                                                                                  |
