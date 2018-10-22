@@ -9,8 +9,8 @@ Storyboards can also be found at https://github.com/CMPUT301F18T06/ManTracker/tr
 # Add record
 ![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/Storyboards/add_record.png)
 
-# Create Account
-![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/Storyboards/create_acc.png)
+# Create Account and Add Problem
+![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/Storyboards/create_acc_and_add_problem.png)
 
 # View Slideshow
 ![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/Storyboards/view_slideshow.png)
