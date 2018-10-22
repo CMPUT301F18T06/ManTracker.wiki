@@ -13,3 +13,5 @@
 ![usecases](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/Use-Cases/Use%20Cases-13.png)  
 ![usecases](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/Use-Cases/Use%20Cases-14.png)  
 ![usecases](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/Use-Cases/Use%20Cases-15.png)  
+![usecases](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/Use-Cases/Use%20Cases-16.png)  
+![usecases](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/Use-Cases/Use%20Cases-17.png)  
