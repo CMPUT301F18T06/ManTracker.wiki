@@ -20,7 +20,7 @@ UC-15: View Account Contact Information
 # Release Requirements (Part 5)
 
 The following use cases will be completed:  
-UC-1: Log-in
+UC-1: Log-in  
 UC-8: View Slideshow of a Medical Problem  
 UC-10: Search for Medical Record  
 UC-11a: Add a Record With Comment  
