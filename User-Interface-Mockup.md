@@ -15,4 +15,5 @@
 ![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/UIDesign/UIDesign-15.png)  
 ![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/UIDesign/UIDesign-16.png)  
 ![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/UIDesign/UIDesign-17.png)  
-![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/UIDesign/UI-Design-18.PNG)  
+![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/UIDesign/UIDesign-18.png)  
+![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/UIDesign/UIDesign-19.png)  
