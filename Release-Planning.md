@@ -10,7 +10,7 @@ UC-3: Edit Medical Problem
 UC-4: View Medical Problem  
 UC-5: View All Records Medical Problem  
 UC-6: Add Comment on Medical Problem  
-UC-7: List patients for Care Provider
+UC-7: List patients for Care Provider  
 UC-9: Add Patients  
 UC-11a  
 UC-11c  
