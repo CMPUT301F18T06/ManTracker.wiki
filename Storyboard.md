@@ -15,9 +15,6 @@
 # View Slideshow
 ![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/Storyboards/view_slideshow.png)  
 
-# View map of Medical Problem Records
-![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/Storyboards/recordmap.png)  
-
 # Search Record or Problem
 ![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/Storyboards/searching.png)
 
