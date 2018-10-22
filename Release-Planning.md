@@ -7,7 +7,6 @@ Some server connectivity will be working.
 The following use cases will be completed:  
 UC-1.1: Account Creation  
 UC-2: Record Medical Problem  
-UC-3: Edit Medical Problem  
 UC-4: View Medical Problem  
 UC-5: View All Records Medical Problem  
 UC-6: Add Comment on Medical Problem  
@@ -25,6 +24,7 @@ UC-15: View Account Contact Information
 
 The following use cases will be completed:  
 UC-1: Log-in  
+UC-3: Edit Medical Problem  
 UC-8: View Slideshow of a Medical Problem  
 UC-10: Search for Medical Record  
 UC-12: Delete Medical Problem  
