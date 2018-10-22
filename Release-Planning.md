@@ -1,6 +1,7 @@
 User stories are mapped to use cases. So only use cases are shown.
 
 # Initial Prototype Requirements (Part 4)
+#### Deadline: 2018-11-20.
 Some server connectivity will be working.
 
 The following use cases will be completed:  
@@ -18,6 +19,7 @@ UC-11d: Add a Record With Upload photos
 UC-15: View Account Contact Information  
 
 # Release Requirements (Part 5)
+#### Deadline: 2018-12-03
 
 The following use cases will be completed:  
 UC-1: Log-in  
