@@ -15,5 +15,8 @@ Storyboards can also be found at https://github.com/CMPUT301F18T06/ManTracker/tr
 # View Slideshow
 ![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/Storyboards/view_slideshow.png)
 
+#Search Record or Problem
+![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/Storyboards/searching.png)
+
 
 
