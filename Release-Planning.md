@@ -14,6 +14,8 @@ UC-6: Add Comment on Medical Problem
 UC-7: List patients for Care Provider  
 UC-9: Add Patients  
 UC-11: Add a Record  
+UC-11a: Add a Record With Comment  
+UC-11b: Add a Record With Geolocation  
 UC-11c: Add a Record With Body location  
 UC-11d: Add a Record With Upload photos  
 UC-15: View Account Contact Information  
@@ -25,8 +27,6 @@ The following use cases will be completed:
 UC-1: Log-in  
 UC-8: View Slideshow of a Medical Problem  
 UC-10: Search for Medical Record  
-UC-11a: Add a Record With Comment  
-UC-11b: Add a Record With Geolocation  
 UC-12: Delete Medical Problem  
 UC-13: Delete Medical Problem Record  
 UC-14: Edit contact information  
