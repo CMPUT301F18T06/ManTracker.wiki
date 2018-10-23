@@ -9,6 +9,9 @@
 # Add record
 ![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/Storyboards/add_record.png)
 
+# Add geolocation
+![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/Storyboards/add_geolocation.png)
+
 # Create Account and Add Problem
 ![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/Storyboards/create_acc_and_add_problem.png)
 
@@ -20,5 +23,4 @@
 
 # View Map of All Recorded Locations
 ![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/Storyboards/recordmap.png)
-
 
