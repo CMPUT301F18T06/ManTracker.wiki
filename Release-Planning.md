@@ -5,7 +5,7 @@ User stories are mapped to use cases. So only use cases are shown.
 
 The following use cases will be completed along with their internal deadlines:  
 
-**Friday, November 9 **
+**Friday, November 9**
 UC-1.1: Account Creation  
 UC-2: Record Medical Problem  
 UC-4: View Medical Problem  
