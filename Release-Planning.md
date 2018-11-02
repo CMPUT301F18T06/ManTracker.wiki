@@ -38,6 +38,7 @@ The four days since the previous deadline will allow us to finish any uncovered 
 The following use cases will be completed along with their internal deadlines:  
 
 **Friday, November 23**
+
 UC-3: Edit Medical Problem  
 UC-12: Delete Medical Problem  
 UC-13: Delete Medical Problem Record  
