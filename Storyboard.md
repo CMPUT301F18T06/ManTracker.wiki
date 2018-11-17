@@ -6,6 +6,9 @@
 # Add photo
 ![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/Storyboards/add_photo.png)
 
+# Add photo
+![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/Storyboards/add_body_location.png)
+
 # Add record
 ![Storyboard](https://github.com/CMPUT301F18T06/ManTracker/blob/master/doc/Storyboards/add_record.png)
 
