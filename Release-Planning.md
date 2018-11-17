@@ -42,6 +42,7 @@ The following use cases will be completed along with their internal deadlines:
 UC-3: Edit Medical Problem  
 UC-12: Delete Medical Problem  
 UC-13: Delete Medical Problem Record  
+Wow Factor
 
 **Friday, November 30**
 
