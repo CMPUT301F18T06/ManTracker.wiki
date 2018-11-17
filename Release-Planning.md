@@ -57,3 +57,6 @@ Completing the rest of the use cases will give us time to get the promotional wo
 
 Promotional video is completed and we are ready to demonstrate.
 
+**Wow Factor**
+Encryption and Decryption of photos.
+
