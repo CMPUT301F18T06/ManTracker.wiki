@@ -19,3 +19,13 @@ Encoding and Decoding of photos code was taken from StackOverflow.
 https://stackoverflow.com/questions/9768611/encode-and-decode-bitmap-object-in-base64-string-in-android  
 Owner Roman Truba  
 Date First Accessed: November 2, 2018  
+
+# Geolocation
+For using the Google Places API and Showing the location of a record on a map we used the following references
+
+https://developers.google.com/maps/documentation/android-sdk/current-place-tutorial
+Owner Google 
+Date First Accessed November 2018
+
+http://www.zoftino.com/android-show-current-location-on-map-example
+Date First Accessed: November 2018  
