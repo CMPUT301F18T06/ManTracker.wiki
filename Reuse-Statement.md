@@ -12,3 +12,10 @@ The skeleton for our ElasticSearch code was taken from the Lab 5 ElasticSearch e
 https://github.com/watts1/lonelyTwitter <br/>
 Owner: Ian Watts <br/>
 Date First Accessed: November 8, 2018
+
+# Encode and Decode an Image
+Encoding and Decoding of photos code was taken from StackOverflow.
+
+https://stackoverflow.com/questions/9768611/encode-and-decode-bitmap-object-in-base64-string-in-android  
+Owner Roman Truba  
+Date First Accessed: November 2, 2018  
