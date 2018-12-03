@@ -6,3 +6,9 @@ Title: Creating a Random String with A-Z and 0-9 In Java <br/>
 Answered By User: Suresh Atta <br/>
 Date: December 12, 2013 <br/>
 
+# ElasticSearch
+The skeleton for our ElasticSearch code was taken from the Lab 5 ElasticSearch exercise on eClass. Namely, we modified the 'AddTweetsTask' and 'GetTweetsTask' to fit the addition of Medical Problems and Records. The owner of the Github branch where the code we used for reference is Ian Watts.
+
+https://github.com/watts1/lonelyTwitter <br/>
+Owner: Ian Watts <br/>
+Date First Accessed: November 8, 2018
